@@ -1,0 +1,865 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>OdontoIjuí · Odontologia com empatia em Ijuí/RS</title>
+  <meta name="description" content="Clínica odontológica no Centro de Ijuí/RS: estética e lentes, ortodontia e alinhadores, implantes, canal, odontopediatria e clínica geral. Agende pelo WhatsApp (55) 9 9110-3555.">
+  <meta name="theme-color" content="#16120e">
+  <link rel="icon" href="/Program Files/Git/odontoijui-demo/favicon.svg" type="image/svg+xml">
+  <!-- primeira pintura: nunca a página crua. O tema (?tema=) e a cor de fundo ligam aqui, antes de qualquer arquivo;
+       a folha do site vem em <link> (segura a pintura até chegar), nunca pelo JS -->
+  <script>
+    (function () {
+      var d = document.documentElement, q = new URLSearchParams(location.search);
+      var temas = { grafite: '#16120e', marinho: '#0f1824', oliva: '#161b16' };
+      var t = q.get('tema');
+      if (!temas[t]) t = 'grafite';
+      d.dataset.tema = t;
+      d.style.backgroundColor = temas[t];
+      d.classList.add('js');
+      if (matchMedia('(hover: none)').matches) d.classList.add('toque');
+      // ?pronto ou movimento reduzido: tudo já no lugar, sem entrada
+      if (q.has('pronto') || matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('sem-entrada');
+      // se o JS não subir em 4 s, o que espera a entrada aparece do jeito normal
+      setTimeout(function () { if (!window.__tsVivo) d.classList.add('sem-entrada'); }, 4000);
+    })();
+  </script>
+  <style>body{margin:0}html:not(.assentou) *,html:not(.assentou) :before,html:not(.assentou) :after{transition:none!important}html.js:not(.sem-entrada) [data-entra],html.js:not(.sem-entrada) [data-revela]{visibility:hidden}</style>
+  <link rel="preload" as="image" href="/Program Files/Git/odontoijui-demo/img/hero-1672.webp" imagesrcset="/Program%20Files/Git/odontoijui-demo/img/hero-960.webp 960w, /Program%20Files/Git/odontoijui-demo/img/hero-1672.webp 1672w" imagesizes="100vw" fetchpriority="high">
+  <script type="module" crossorigin src="/Program Files/Git/odontoijui-demo/assets/index-cf-AdGA-.js"></script>
+  <link rel="stylesheet" crossorigin href="/Program Files/Git/odontoijui-demo/assets/index-DqA3tVPS.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <!-- Os desenhos do site, uma vez só: <svg class="ic"><use href="#i-seta"/></svg> usa cada um na cor do texto.
+     O degradê "ouro" pinta o selo da marca no topo e no rodapé. -->
+<svg class="desenhos" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="ouro" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="var(--metal-claro)"/>
+      <stop offset="0.5" stop-color="var(--metal)"/>
+      <stop offset="1" stop-color="var(--metal-escuro)"/>
+    </linearGradient>
+  </defs>
+  <symbol id="i-seta" viewBox="0 0 24 24"><path d="M3 12h17.5M14 5.5l6.5 6.5-6.5 6.5"/></symbol>
+  <symbol id="i-vira" viewBox="0 0 24 24"><path d="M9.500 5.500 16 12l-6.500 6.500"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M8 9h8M8 12.2h8M8 15.4h5"/></symbol>
+  <symbol id="i-pessoas" viewBox="0 0 24 24"><circle cx="9" cy="8.4" r="3.2"/><path d="M3 19.5c0-3.3 2.7-5.7 6-5.7s6 2.4 6 5.7"/><circle cx="17.2" cy="9.4" r="2.4"/><path d="M16.4 14.2c2.8.2 4.6 2.2 4.6 5"/></symbol>
+  <symbol id="i-grafico" viewBox="0 0 24 24"><path d="M4.5 20v-5.5M9.5 20v-8M14.5 20v-6M19.5 20V10M4.5 9.5l5-3.2 5 2.2 5-4.8M16.3 3.7h3.2v3.2"/></symbol>
+  <symbol id="i-contrato" viewBox="0 0 24 24"><path d="M7 3.5h7l4.5 4.5V19a1.5 1.5 0 0 1-1.5 1.5H7A1.5 1.5 0 0 1 5.500 19V5A1.5 1.5 0 0 1 7 3.5zM14 3.5V8h4.5M8.500 12h7M8.500 15.500h7"/></symbol>
+  <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 3.2l7 2.6v5.400c0 4.400-2.900 7.700-7 9.600-4.100-1.900-7-5.200-7-9.600V5.800z"/></symbol>
+  <symbol id="i-casa" viewBox="0 0 24 24"><path d="M3.800 11.300 12 4.300l8.200 7M6.200 9.600v9.900h11.600V9.600M10 19.500v-5.200h4v5.200"/></symbol>
+  <symbol id="i-tributo" viewBox="0 0 24 24"><path d="M6.500 3.500h11v17l-2.200-1.500-1.700 1.500-1.600-1.500-1.600 1.500-1.700-1.500-2.200 1.500zM14.700 8.300l-5.400 6"/><circle cx="9.700" cy="8.900" r="1.200"/><circle cx="14.300" cy="13.700" r="1.200"/></symbol>
+  <symbol id="i-conversa" viewBox="0 0 24 24"><path d="M12 3.500a8.500 8.500 0 0 0-7.400 12.700L3.500 20.500l4.500-1.100A8.500 8.500 0 1 0 12 3.500z"/><path d="M9.200 8.400c-.4 3 2.300 6.300 5.900 6.700l1.100-1.500-1.800-1.200-.9.800c-1-.5-1.900-1.400-2.400-2.500l.8-.9-1.100-1.900z"/></symbol>
+  <symbol id="i-fone" viewBox="0 0 24 24"><path d="M6.500 3.800h3l1.400 3.900-1.900 1.400a11 11 0 0 0 5.900 5.900l1.400-1.900 3.900 1.400v3a1.800 1.800 0 0 1-2 1.800C10.700 18.500 5.500 13.300 4.700 5.800a1.800 1.800 0 0 1 1.800-2z"/></symbol>
+  <symbol id="i-carta" viewBox="0 0 24 24"><rect x="3.500" y="5.500" width="17" height="13" rx="2"/><path d="M4.200 7.200 12 13l7.800-5.800"/></symbol>
+  <symbol id="i-pino" viewBox="0 0 24 24"><path d="M12 21s6.500-5.600 6.500-10.600a6.500 6.500 0 0 0-13 0C5.500 15.400 12 21 12 21z"/><circle cx="12" cy="10.300" r="2.300"/></symbol>
+  <symbol id="i-mapa" viewBox="0 0 24 24"><path d="M9 4.500 3.800 6.500v13L9 17.500l6 2 5.200-2v-13L15 6.500zM9 4.500v13M15 6.500v13"/></symbol>
+  <symbol id="i-balao" viewBox="0 0 24 24"><path d="M5 5.500h14a1.500 1.500 0 0 1 1.500 1.500v8a1.500 1.500 0 0 1-1.500 1.500h-7l-4.500 3.500v-3.500H5A1.500 1.500 0 0 1 3.500 15V7A1.500 1.500 0 0 1 5 5.500z"/></symbol>
+  <symbol id="i-cadeado" viewBox="0 0 24 24"><rect x="5.500" y="10.500" width="13" height="9.500" rx="2"/><path d="M8.500 10.500V8a3.500 3.500 0 0 1 7 0v2.500"/></symbol>
+  <symbol id="i-tela" viewBox="0 0 24 24"><rect x="3.500" y="5" width="17" height="11.500" rx="1.500"/><path d="M9 20h6M12 16.500V20"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4.500 8h15M4.500 12h15M4.500 16h15"/></symbol>
+  <symbol id="i-fechar" viewBox="0 0 24 24"><path d="M6.500 6.500l11 11M17.500 6.500l-11 11"/></symbol>
+  <symbol id="i-aspas" viewBox="0 0 24 24"><path d="M4.500 17.500v-4.300c0-3.400 1.900-5.800 4.800-6.700l.6 1.500c-1.600.6-2.400 1.800-2.500 3.300h2.400v6.200zM13.500 17.500v-4.300c0-3.400 1.900-5.800 4.800-6.700l.6 1.500c-1.600.6-2.400 1.800-2.500 3.300h2.400v6.200z"/></symbol>
+  <symbol id="i-dente" viewBox="0 0 24 24"><path d="M12 6.200C10.600 4.600 7.300 4.200 6.400 6.700 5.600 8.900 6.600 10.900 7.500 13.100 8.200 14.900 8.400 19.800 9.500 19.900 10.700 20 10.700 15.700 12 15 13.300 15.700 13.300 20 14.500 19.900 15.600 19.800 15.800 14.900 16.500 13.100 17.400 10.900 18.400 8.900 17.600 6.700 16.700 4.200 13.400 4.600 12 6.200Z"/></symbol>
+  <symbol id="i-brilho" viewBox="0 0 24 24"><path d="M10 3.500 11.600 8.400 16.500 10 11.600 11.600 10 16.500 8.400 11.600 3.500 10 8.400 8.400ZM17.500 14.500l.8 2.200 2.200.8-2.200.8-.8 2.200-.8-2.200-2.200-.8 2.200-.8Z"/></symbol>
+  <symbol id="i-alinha" viewBox="0 0 24 24"><path d="M3.500 12c2.500-3 14.500-3 17 0M3.500 12c2.500 3 14.500 3 17 0M8 10.200v3.600M12 9.800v4.400M16 10.200v3.600"/></symbol>
+  <symbol id="i-implante" viewBox="0 0 24 24"><path d="M7 4.500h10l-1 4H8ZM9 8.500h6M9.500 11h5M10 13.500h4M10.500 16h3M11 18.500l1 2 1-2"/></symbol>
+  <symbol id="i-crianca" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><path d="M9 10.300v.4M15 10.300v.4M8.800 14.200c1.700 2 4.700 2 6.400 0"/></symbol>
+  <symbol id="i-lua" viewBox="0 0 24 24"><path d="M19.500 14.500A8 8 0 0 1 9.500 4.500a8 8 0 1 0 10 10Z"/></symbol>
+  <symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><path d="M12 7.500V12l3 2"/></symbol>
+  <symbol id="i-estrela" viewBox="0 0 24 24"><path d="M12 3.800l2.500 5.200 5.700.8-4.100 4 1 5.600L12 16.700 6.900 19.400l1-5.600-4.100-4 5.700-.8Z"/></symbol>
+</svg>
+
+  <!-- Topo: preso à tela. No hero é transparente (cápsula de vidro só nos links); depois dele vira uma barra escura,
+     que some quando a página desce e volta quando ela sobe (src/motion/topo.js). Os links da cápsula marcam a seção
+     em que a página está: cada um aponta para o id de uma seção. -->
+<header class="topo" data-topo>
+  <div class="topo__barra">
+    <a class="marca" href="#inicio" aria-label="OdontoIjuí: voltar ao início">
+      <span class="marca__selo selo--ouro"><svg class="selo" viewBox="0 0 240 240" aria-hidden="true" focusable="false"><circle class="selo__aro" cx="120" cy="120" r="116" pathLength="1"/><circle class="selo__fio" cx="120" cy="120" r="105.5" pathLength="1"/><path class="selo__e" d="M120 80C108 65 79 61 71 83C64 103 73 121 81 141C87 157 89 183 99 185C109 187 109 157 120 151C131 157 131 187 141 185C151 183 153 157 159 141C167 121 176 103 169 83C161 61 132 65 120 80Z"/></svg>
+</span>
+      <span class="marca__nome">
+        <span class="marca__linha">OdontoIjuí</span>
+        <span class="marca__sub">Odontologia com empatia</span>
+      </span>
+    </a>
+
+    <nav class="topo__nav" aria-label="Seções do site">
+      <span class="topo__realce" aria-hidden="true"></span>
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#areas">Especialidades</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <div class="topo__fim">
+      <button class="botao botao--claro topo__cta" type="button" data-agendar>
+        <span class="botao__txt">Agendar avaliação</span>
+        <span class="botao__seta"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg>
+</span>
+      </button>
+      <button class="topo__menu" type="button" data-abre="menu" aria-haspopup="dialog" aria-controls="menu" aria-label="Abrir o menu">
+        <svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+
+  <main id="conteudo">
+    <!-- Hero: a recepção da clínica em tela cheia. Cada botão é uma especialidade, na mesma ordem das frases de
+     .hero__falas; data-socio diz qual dentista aparece no cartão (src/motion/hero.js lê tudo daqui).
+     QUEM ATENDE CADA ESPECIALIDADE é uma leitura do Instagram: confirmar com a clínica. -->
+<section class="hero gruda s-noite" id="inicio" data-hero>
+  <span class="vaga-inicio" data-vaga="inicio" aria-hidden="true"></span>
+  <div class="hero__palco">
+    <div class="hero__fundo hero__fundo--desenho" aria-hidden="true">
+      <!-- Fundo desenhado (nítido em qualquer tela): ripado dourado como a parede da recepção e o dente grande da marca.
+           Para trocar por foto profissional, volte a pôr um <img> aqui. -->
+      <svg class="hero__arte" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <radialGradient id="h-luz" cx="74%" cy="46%" r="55%"><stop offset="0" stop-color="#c9a45c" stop-opacity=".34"/><stop offset=".45" stop-color="#7a5a2c" stop-opacity=".12"/><stop offset="1" stop-color="#16120e" stop-opacity="0"/></radialGradient>
+          <linearGradient id="h-ouro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3dca4"/><stop offset=".5" stop-color="#c9a45c"/><stop offset="1" stop-color="#7a5a2c"/></linearGradient>
+          <linearGradient id="h-ripa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9a45c" stop-opacity="0"/><stop offset=".5" stop-color="#c9a45c" stop-opacity=".16"/><stop offset="1" stop-color="#c9a45c" stop-opacity="0"/></linearGradient>
+          <pattern id="h-ripado" width="38" height="900" patternUnits="userSpaceOnUse"><rect x="0" width="1.4" height="900" fill="url(#h-ripa)"/></pattern>
+        </defs>
+        <rect width="1600" height="900" fill="#16120e"/>
+        <rect x="760" width="840" height="900" fill="url(#h-ripado)"/>
+        <rect width="1600" height="900" fill="url(#h-luz)"/>
+        <g class="hero__dente" transform="translate(1250 430) scale(2.7) translate(-120 -125)">
+          <circle cx="120" cy="125" r="116" fill="none" stroke="url(#h-ouro)" stroke-width="1" opacity=".7"/>
+          <circle cx="120" cy="125" r="104" fill="none" stroke="url(#h-ouro)" stroke-width=".6" opacity=".45"/>
+          <path d="M120 80C108 65 79 61 71 83C64 103 73 121 81 141C87 157 89 183 99 185C109 187 109 157 120 151C131 157 131 187 141 185C151 183 153 157 159 141C167 121 176 103 169 83C161 61 132 65 120 80Z" fill="url(#h-ouro)" fill-opacity=".10" stroke="url(#h-ouro)" stroke-width="2" pathLength="1"/>
+        </g>
+      </svg>
+    </div>
+    <div class="hero__sombra" aria-hidden="true"></div>
+
+    <div class="hero__cima">
+      <p class="rotulo hero__rotulo" data-entra>OdontoIjuí · Centro de Ijuí</p>
+      <h1 class="hero__titulo" data-entra>
+        <span class="l"><span>Odontologia</span></span>
+        <span class="l"><span>com empatia</span></span>
+        <span class="l"><span class="apagado">para a família toda.</span></span>
+      </h1>
+    </div>
+
+    <div class="hero__lado">
+      <div class="hero__falas" data-entra>
+        <p class="hero__fala ativa">Lentes em cerâmica, facetas e clareamento planejados com calma, olhando o sorriso inteiro.</p>
+        <p class="hero__fala">Aparelho ou alinhador invisível, com o plano explicado em cada etapa.</p>
+        <p class="hero__fala">Implante para devolver o dente que falta, com planejamento e acompanhamento de perto.</p>
+        <p class="hero__fala">Canal com endodontista: tratamento feito por quem cuida só disso.</p>
+        <p class="hero__fala">A primeira consulta do seu filho com quem tem paciência e jeito com criança.</p>
+        <p class="hero__fala">Limpeza, restauração e revisão: o cuidado de rotina da família inteira.</p>
+      </div>
+      <div class="passos hero__passos" data-entra>
+        <button class="hero__vira hero__vira--volta" type="button" data-volta aria-label="Especialidade anterior"><svg class="ic" aria-hidden="true"><use href="#i-vira"/></svg></button>
+        <span class="passos__n" data-atual>01</span>
+        <span class="passos__linha"><i></i></span>
+        <span class="passos__t" data-total>06</span>
+        <button class="hero__vira" type="button" data-avanca aria-label="Próxima especialidade"><svg class="ic" aria-hidden="true"><use href="#i-vira"/></svg></button>
+      </div>
+    </div>
+
+    <ul class="hero__areas" aria-label="Especialidades">
+      <li data-entra><button class="chip ativo" type="button" data-socio="ruani" aria-pressed="true">Estética e lentes</button></li>
+      <li data-entra><button class="chip" type="button" data-socio="bianca" aria-pressed="false">Ortodontia e alinhadores</button></li>
+      <li data-entra><button class="chip" type="button" data-socio="ruani" aria-pressed="false">Implantes</button></li>
+      <li data-entra><button class="chip" type="button" data-socio="laura" aria-pressed="false">Tratamento de canal</button></li>
+      <li data-entra><button class="chip" type="button" data-socio="ellen" aria-pressed="false">Odontopediatria</button></li>
+      <li data-entra><button class="chip" type="button" data-socio="maria" aria-pressed="false">Clínica geral</button></li>
+    </ul>
+
+    <aside class="hero__socio vidro vidro--escuro" data-entra aria-label="Quem atende a especialidade">
+      <div class="hero__pessoa ativa" data-socio="ruani">
+        <img src="/Program Files/Git/odontoijui-demo/img/retrato-ruani-320.webp" width="320" height="400" alt="Retrato de Dra. Ruani Schuster" decoding="async">
+        <div class="hero__ficha">
+          <p class="hero__nome">Dra. Ruani Schuster</p>
+          <p class="rotulo hero__cargo">Estética e implantes</p>
+          <span class="hero__tempo" aria-hidden="true"><i></i></span>
+          <p class="hero__nota">+9 anos na equipe</p>
+        </div>
+      </div>
+      <div class="hero__pessoa" data-socio="bianca">
+        <img src="/Program Files/Git/odontoijui-demo/img/retrato-bianca-320.webp" width="320" height="400" alt="Retrato de Dra. Bianca Kahl Schuster" decoding="async">
+        <div class="hero__ficha">
+          <p class="hero__nome">Dra. Bianca Kahl Schuster</p>
+          <p class="rotulo hero__cargo">Ortodontia e alinhadores</p>
+          <span class="hero__tempo" aria-hidden="true"><i></i></span>
+          <p class="hero__nota">+5 anos na equipe</p>
+        </div>
+      </div>
+      <div class="hero__pessoa" data-socio="laura">
+        <img src="/Program Files/Git/odontoijui-demo/img/retrato-laura-320.webp" width="320" height="400" alt="Retrato de Dra. Laura Dias Doebber" decoding="async">
+        <div class="hero__ficha">
+          <p class="hero__nome">Dra. Laura Dias Doebber</p>
+          <p class="rotulo hero__cargo">Endodontia</p>
+          <span class="hero__tempo" aria-hidden="true"><i></i></span>
+          <p class="hero__nota">+5 anos na equipe</p>
+        </div>
+      </div>
+      <div class="hero__pessoa" data-socio="ellen">
+        <img src="/Program Files/Git/odontoijui-demo/img/retrato-ellen-320.webp" width="320" height="400" alt="Retrato de Dra. Ellen M. do Amaral" decoding="async">
+        <div class="hero__ficha">
+          <p class="hero__nome">Dra. Ellen M. do Amaral</p>
+          <p class="rotulo hero__cargo">Odontopediatria</p>
+          <span class="hero__tempo" aria-hidden="true"><i></i></span>
+          <p class="hero__nota">+3 anos na equipe</p>
+        </div>
+      </div>
+      <div class="hero__pessoa" data-socio="maria">
+        <img src="/Program Files/Git/odontoijui-demo/img/retrato-maria-320.webp" width="320" height="400" alt="Retrato de Dra. Maria Eduarda" decoding="async">
+        <div class="hero__ficha">
+          <p class="hero__nome">Dra. Maria Eduarda</p>
+          <p class="rotulo hero__cargo">Clínica geral</p>
+          <span class="hero__tempo" aria-hidden="true"><i></i></span>
+          <p class="hero__nota">+1 ano na equipe</p>
+        </div>
+      </div>
+    </aside>
+    <div class="hero__veu" aria-hidden="true"></div>
+  </div>
+</section>
+
+    <!-- Sobre: texto à esquerda, a equipe na foto à direita, com os números do Google num painel de vidro.
+     A nota e o número de avaliações foram lidos no Google em 02/12/2026: atualizar quando mudarem. -->
+<section class="secao gruda sobre s-papel" id="sobre" data-elo="#sobre">
+  <div class="agua sobre__agua" data-desliza="46"><svg class="selo" viewBox="0 0 240 240" aria-hidden="true" focusable="false"><circle class="selo__aro" cx="120" cy="120" r="116" pathLength="1"/><circle class="selo__fio" cx="120" cy="120" r="105.5" pathLength="1"/><path class="selo__e" d="M120 80C108 65 79 61 71 83C64 103 73 121 81 141C87 157 89 183 99 185C109 187 109 157 120 151C131 157 131 187 141 185C151 183 153 157 159 141C167 121 176 103 169 83C161 61 132 65 120 80Z"/></svg>
+</div>
+  <div class="caixa sobre__grade">
+    <div class="sobre__texto" data-escada>
+      <header class="cabeca">
+        <p class="rotulo" data-revela="sobe">Sobre a clínica</p>
+        <h2 class="titulo" data-revela="linhas">
+          <span class="l"><span>Cuidado de perto,</span></span>
+          <span class="l"><span>sem pressa</span></span>
+          <span class="l"><span class="apagado">e sem susto.</span></span>
+        </h2>
+      </header>
+      <p class="texto" data-revela="sobe">A OdontoIjuí fica no Centro de Ijuí e reúne dentistas de várias especialidades na mesma casa. Do clareamento ao implante, da primeira consulta da criança ao canal, você é atendido por quem cuida daquela área.</p>
+      <p class="texto" data-revela="sobe">O jeito da casa está no nome que a gente escolheu para o Instagram: odontologia com empatia. Explicar cada etapa, respeitar o seu tempo e cuidar para a consulta ser tranquila.</p>
+      <div class="acoes" data-revela="sobe">
+        <button class="botao" type="button" data-agendar>
+          <span class="botao__txt">Agendar avaliação</span>
+          <span class="botao__seta"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg>
+</span>
+        </button>
+        <a class="elo" href="#areas">
+          <span class="elo__ic"><svg class="ic" aria-hidden="true"><use href="#i-pessoas"/></svg></span>
+          <span class="elo__txt">Conheça as dentistas</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="sobre__quadro">
+      <div class="foto sobre__foto" data-revela="foto">
+        <img src="/Program Files/Git/odontoijui-demo/img/sobre-1254.webp" srcset="/Program%20Files/Git/odontoijui-demo/img/sobre-720.webp 720w, /Program%20Files/Git/odontoijui-demo/img/sobre-1254.webp 1254w" sizes="(max-width: 899px) 100vw, 640px" width="1254" height="868" alt="Parte da equipe da OdontoIjuí na clínica" loading="lazy" decoding="async" data-desliza>
+      </div>
+      <ul class="sobre__numeros vidro" data-revela="sobe" style="--i: 4">
+        <li>
+          <span class="rotulo">Nota no Google</span>
+          <span class="numero numero--frase">5,0</span>
+          <span class="rotulo">de 5 estrelas</span>
+        </li>
+        <li>
+          <span class="numero" data-conta="172">172</span>
+          <span class="rotulo">avaliações <br>no Google</span>
+        </li>
+        <li>
+          <span class="rotulo">Na equipe há</span>
+          <span class="numero" data-conta="9" data-antes="+" data-depois=" anos">+9 anos</span>
+          <span class="rotulo">a dentista mais antiga</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+    <!-- Especialidades: cinco cartões, um por dentista; cada um abre o painel com o detalhe (data-painel="area-..." aponta para o
+     <template> de mesmo nome em painel.html). Sem preço e sem promessa de resultado (regras do CFO). -->
+<section class="secao gruda areas s-noite" id="areas" data-elo="#areas">
+  <div class="agua areas__agua" data-desliza="40"><svg class="selo" viewBox="0 0 240 240" aria-hidden="true" focusable="false"><circle class="selo__aro" cx="120" cy="120" r="116" pathLength="1"/><circle class="selo__fio" cx="120" cy="120" r="105.5" pathLength="1"/><path class="selo__e" d="M120 80C108 65 79 61 71 83C64 103 73 121 81 141C87 157 89 183 99 185C109 187 109 157 120 151C131 157 131 187 141 185C151 183 153 157 159 141C167 121 176 103 169 83C161 61 132 65 120 80Z"/></svg>
+</div>
+  <div class="caixa">
+    <div class="areas__topo">
+      <header class="cabeca">
+        <p class="rotulo" data-revela="sobe">Especialidades</p>
+        <h2 class="titulo" data-revela="linhas">
+          <span class="l"><span>Cada tratamento</span></span>
+          <span class="l"><span class="apagado">com quem é da área.</span></span>
+        </h2>
+      </header>
+      <div class="areas__lado" data-revela="sobe" style="--i: 3">
+        <p class="texto">Na mesma clínica, dentistas de especialidades diferentes olham o seu caso juntas e combinam o plano com você.</p>
+        <p class="rotulo areas__nota">Avaliação <br>antes de <br>qualquer tratamento.</p>
+      </div>
+    </div>
+
+    <ul class="areas__lista" data-revela="grupo">
+      <li class="area" data-seta>
+        <div class="foto area__foto">
+          <img src="/Program Files/Git/odontoijui-demo/img/retrato-ruani-320.webp" srcset="/Program%20Files/Git/odontoijui-demo/img/retrato-ruani-320.webp 320w, /Program%20Files/Git/odontoijui-demo/img/retrato-ruani-720.webp 720w" sizes="(max-width: 899px) 96px, 210px" width="480" height="320" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="area__corpo">
+          <svg class="ic area__ic" aria-hidden="true"><use href="#i-brilho"/></svg>
+          <h3 class="area__nome"><button class="area__abre" type="button" data-abre="painel" data-painel="area-estetica" aria-haspopup="dialog">Estética <br>e implantes</button></h3>
+          <p class="area__txt">Lentes, facetas, clareamento e implantes.</p>
+          <span class="seta area__seta" aria-hidden="true"><span class="seta__ic"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg>
+</span></span>
+        </div>
+      </li>
+      <li class="area" data-seta>
+        <div class="foto area__foto">
+          <img src="/Program Files/Git/odontoijui-demo/img/retrato-bianca-320.webp" srcset="/Program%20Files/Git/odontoijui-demo/img/retrato-bianca-320.webp 320w, /Program%20Files/Git/odontoijui-demo/img/retrato-bianca-720.webp 720w" sizes="(max-width: 899px) 96px, 210px" width="480" height="320" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="area__corpo">
+          <svg class="ic area__ic" aria-hidden="true"><use href="#i-alinha"/></svg>
+          <h3 class="area__nome"><button class="area__abre" type="button" data-abre="painel" data-painel="area-orto" aria-haspopup="dialog">Ortodontia <br>e alinhadores</button></h3>
+          <p class="area__txt">Aparelho fixo e alinhador invisível.</p>
+          <span class="seta area__seta" aria-hidden="true"><span class="seta__ic"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg>
+</span></span>
+        </div>
+      </li>
+      <li class="area" data-seta>
+        <div class="foto area__foto">
+          <img src="/Program Files/Git/odontoijui-demo/img/retrato-laura-320.webp" srcset="/Program%20Files/Git/odontoijui-demo/img/retrato-laura-320.webp 320w, /Program%20Files/Git/odontoijui-demo/img/retrato-laura-720.webp 720w" sizes="(max-width: 899px) 96px, 210px" width="480" height="320" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="area__corpo">
+          <svg class="ic area__ic" aria-hidden="true"><use href="#i-dente"/></svg>
+          <h3 class="area__nome"><button class="area__abre" type="button" data-abre="painel" data-painel="area-canal" aria-haspopup="dialog">Tratamento <br>de canal</button></h3>
+          <p class="area__txt">Feito pela endodontista da equipe.</p>
+          <span class="seta area__seta" aria-hidden="true"><span class="seta__ic"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg>
+</span></span>
+        </div>
+      </li>
+      <li class="area" data-seta>
+        <div class="foto area__foto">
+          <img src="/Program Files/Git/odontoijui-demo/img/retrato-ellen-320.webp" srcset="/Program%20Files/Git/odontoijui-demo/img/retrato-ellen-320.webp 320w, /Program%20Files/Git/odontoijui-demo/img/retrato-ellen-720.webp 720w" sizes="(max-width: 899px) 96px, 210px" width="480" height="320" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="area__corpo">
+          <svg class="ic area__ic" aria-hidden="true"><use href="#i-crianca"/></svg>
+          <h3 class="area__nome"><button class="area__abre" type="button" data-abre="painel" data-painel="area-criancas" aria-haspopup="dialog">Odonto<wbr>pediatria</button></h3>
+          <p class="area__txt">Consulta de criança, com calma e no tempo dela.</p>
+          <span class="seta area__seta" aria-hidden="true"><span class="seta__ic"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg>
+</span></span>
+        </div>
+      </li>
+      <li class="area" data-seta>
+        <div class="foto area__foto">
+          <img src="/Program Files/Git/odontoijui-demo/img/retrato-maria-320.webp" srcset="/Program%20Files/Git/odontoijui-demo/img/retrato-maria-320.webp 320w, /Program%20Files/Git/odontoijui-demo/img/retrato-maria-720.webp 720w" sizes="(max-width: 899px) 96px, 210px" width="480" height="320" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="area__corpo">
+          <svg class="ic area__ic" aria-hidden="true"><use href="#i-dente"/></svg>
+          <h3 class="area__nome"><button class="area__abre" type="button" data-abre="painel" data-painel="area-geral" aria-haspopup="dialog">Clínica <br>geral</button></h3>
+          <p class="area__txt">Limpeza, restauração e revisão da família.</p>
+          <span class="seta area__seta" aria-hidden="true"><span class="seta__ic"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg>
+</span></span>
+        </div>
+      </li>
+    </ul>
+
+    <div class="acoes areas__acoes" data-revela="sobe">
+      <button class="botao botao--claro" type="button" data-agendar>
+        <span class="botao__txt">Agendar avaliação</span>
+        <span class="botao__seta"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg>
+</span>
+      </button>
+      <a class="elo" href="https://wa.me/5555991103555?text=Ol%C3%A1%21%20N%C3%A3o%20sei%20qual%20tratamento%20preciso.%20Posso%20tirar%20uma%20d%C3%BAvida%3F" target="_blank" rel="noopener">
+        <span class="elo__ic"><svg class="ic" aria-hidden="true"><use href="#i-conversa"/></svg></span>
+        <span class="elo__txt">Não sabe qual tratamento precisa? Pergunte no WhatsApp.</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+    <!-- Destaque: DTM, dor orofacial, ronco e apneia (do post da Dra. Ruani no Instagram). Sem números de resultado. -->
+<section class="secao destaque s-papel" id="dtm" data-elo="#areas">
+  <div class="caixa">
+    <div class="destaque__grade">
+      <div class="destaque__texto" data-escada>
+        <header class="cabeca">
+          <p class="rotulo" data-revela="sobe">Dor na mandíbula e ronco</p>
+          <h2 class="titulo" data-revela="linhas">
+            <span class="l"><span>Dor no rosto</span></span>
+            <span class="l"><span>também é</span></span>
+            <span class="l"><span class="apagado">caso de dentista.</span></span>
+          </h2>
+        </header>
+        <p class="texto" data-revela="sobe">Estalo ao abrir a boca, dor de cabeça ao acordar, dente desgastado de apertar à noite, ronco que atrapalha o sono da casa. A Dra. Ruani Schuster atende DTM, dor orofacial, ronco e apneia e explica o que pode ser feito no seu caso.</p>
+        <div class="acoes" data-revela="sobe">
+          <button class="botao" type="button" data-agendar data-esp="dtm">
+            <span class="botao__txt">Agendar avaliação</span>
+            <span class="botao__seta"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg>
+</span>
+          </button>
+          <button class="elo" type="button" data-abre="painel" data-painel="area-dtm" aria-haspopup="dialog">
+            <span class="elo__ic"><svg class="ic" aria-hidden="true"><use href="#i-doc"/></svg></span>
+            <span class="elo__txt">Sinais para prestar atenção</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="destaque__quadro">
+        <div class="foto destaque__foto" data-revela="foto">
+          <img src="/Program Files/Git/odontoijui-demo/img/destaque-1672.webp" srcset="/Program%20Files/Git/odontoijui-demo/img/destaque-960.webp 960w, /Program%20Files/Git/odontoijui-demo/img/destaque-1672.webp 1672w" sizes="(max-width: 899px) 100vw, 62vw" width="960" height="800" alt="Dra. Ruani Schuster" loading="lazy" decoding="async" data-desliza>
+        </div>
+        <ul class="destaque__prazos vidro vidro--escuro" data-revela="lado" style="--i: 5">
+          <li><span class="rotulo">Atende</span><span class="destaque__valor"><span class="numero numero--frase">DTM</span></span></li>
+          <li><span class="rotulo">e também</span><span class="destaque__valor"><span class="numero numero--frase">Ronco</span></span></li>
+          <li><span class="rotulo">e</span><span class="destaque__valor"><span class="numero numero--frase">Apneia</span></span></li>
+        </ul>
+      </div>
+    </div>
+
+    <ul class="destaque__pontos" data-revela="grupo">
+      <li><span class="destaque__ladrilho"><svg class="ic" aria-hidden="true"><use href="#i-dente"/></svg></span><div><h3>Estalo ou trava</h3><p>A mandíbula estala, trava ou dói para abrir e mastigar.</p></div></li>
+      <li><span class="destaque__ladrilho"><svg class="ic" aria-hidden="true"><use href="#i-lua"/></svg></span><div><h3>Aperta à noite</h3><p>Acorda com o rosto cansado ou com dor de cabeça.</p></div></li>
+      <li><span class="destaque__ladrilho"><svg class="ic" aria-hidden="true"><use href="#i-balao"/></svg></span><div><h3>Ronco</h3><p>Ronco alto ou pausas na respiração durante o sono.</p></div></li>
+      <li><span class="destaque__ladrilho"><svg class="ic" aria-hidden="true"><use href="#i-pessoas"/></svg></span><div><h3>Avaliação primeiro</h3><p>O tratamento só é indicado depois de examinar o seu caso.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+    <!-- equipe tirada a pedido (as dentistas já aparecem no topo e nas Especialidades) -->
+    <!-- Avaliações (vem do Pente Fino): a nota do Google rola no hodômetro e os trechos de avaliações passam em pilha.
+     Os trechos são pedaços de avaliações públicas no Google: pedir à clínica o ok para usar (e o nome de quem
+     escreveu, se ela quiser mostrar). A nota e o total foram lidos em 02/12/2026. -->
+<section class="secao avaliacoes s-noite" id="avaliacoes" data-elo="#avaliacoes">
+  <div class="caixa avaliacoes__miolo">
+    <div class="avaliacoes__nota" data-revela="sobe">
+      <p class="rotulo">Nota no Google</p>
+      <p class="nota-grande" aria-label="Nota 5,0 de 5"><span>5</span><span class="nota-grande__virgula">,</span><span>0</span></p>
+      <p class="avaliacoes__estrelas" aria-hidden="true"><svg class="ic ic--cheio"><use href="#i-estrela"/></svg><svg class="ic ic--cheio"><use href="#i-estrela"/></svg><svg class="ic ic--cheio"><use href="#i-estrela"/></svg><svg class="ic ic--cheio"><use href="#i-estrela"/></svg><svg class="ic ic--cheio"><use href="#i-estrela"/></svg></p>
+      <p class="rotulo avaliacoes__fonte">172 avaliações no Google</p>
+    </div>
+    <div class="avaliacoes__lado">
+      <header class="cabeca">
+        <p class="rotulo" data-revela="sobe">Quem já veio</p>
+        <h2 class="titulo" data-revela="linhas">
+          <span class="l"><span>O que os pacientes</span></span>
+          <span class="l"><span class="apagado">dizem da clínica.</span></span>
+        </h2>
+      </header>
+      <div class="pilha" data-revela="sobe">
+        <blockquote class="depo is-topo"><svg class="ic depo__aspas" aria-hidden="true"><use href="#i-aspas"/></svg><p>Clinica excelentes profissionais, equipe médica maravilhosa!!</p><footer class="rotulo">Avaliação no Google · nome [preencher]</footer></blockquote>
+        <blockquote class="depo"><svg class="ic depo__aspas" aria-hidden="true"><use href="#i-aspas"/></svg><p>Foi a primeira consulta do meu filho com a odontopediatra e a Dra. […]</p><footer class="rotulo">Avaliação no Google · nome [preencher]</footer></blockquote>
+        <blockquote class="depo"><svg class="ic depo__aspas" aria-hidden="true"><use href="#i-aspas"/></svg><p>Espaço aconchegante, ótima localização, fácil estacionamento!</p><footer class="rotulo">Avaliação no Google · nome [preencher]</footer></blockquote>
+      </div>
+      <div class="acoes">
+        <button class="botao botao--claro botao--pequeno pilha__proximo" type="button"><span class="botao__txt">Próxima avaliação</span><span class="botao__seta"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg>
+</span></button>
+        <a class="elo" href="https://www.google.com/maps/search/?api=1&amp;query=OdontoIju%C3%AD%20Rua%20%C3%81lvaro%20Chaves%2078%20Iju%C3%AD" target="_blank" rel="noopener"><span class="elo__ic"><svg class="ic" aria-hidden="true"><use href="#i-estrela"/></svg></span><span class="elo__txt">Ler todas no Google</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Contato: WhatsApp, telefone e Instagram; o endereço com o mapa desenhado e o horário de hoje em destaque
+     (src/motion/horario.js marca o dia e diz se está aberto agora). O mapa é um desenho; o botão leva ao Google Maps. -->
+<section class="secao contato s-papel" id="contato" data-elo="#contato">
+  <span class="vaga-contato" data-vaga="contato" aria-hidden="true"></span>
+  <div class="agua contato__agua" data-desliza="46"><svg class="selo" viewBox="0 0 240 240" aria-hidden="true" focusable="false"><circle class="selo__aro" cx="120" cy="120" r="116" pathLength="1"/><circle class="selo__fio" cx="120" cy="120" r="105.5" pathLength="1"/><path class="selo__e" d="M120 80C108 65 79 61 71 83C64 103 73 121 81 141C87 157 89 183 99 185C109 187 109 157 120 151C131 157 131 187 141 185C151 183 153 157 159 141C167 121 176 103 169 83C161 61 132 65 120 80Z"/></svg>
+</div>
+  <div class="caixa contato__grade">
+    <div class="contato__texto" data-escada>
+      <header class="cabeca">
+        <p class="rotulo" data-revela="sobe">Fale com a clínica</p>
+        <h2 class="titulo" data-revela="linhas">
+          <span class="l"><span>Marque uma avaliação.</span></span>
+          <span class="l"><span class="apagado">A gente encontra o melhor horário.</span></span>
+        </h2>
+      </header>
+      <p class="texto" data-revela="sobe">Chame no WhatsApp ou ligue: a recepção vê o melhor horário com a dentista certa para o seu caso.</p>
+
+      <ul class="contato__vias" data-revela="grupo">
+        <li>
+          <a class="via via--cheia" href="https://wa.me/5555991103555?text=Ol%C3%A1%21%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20OdontoIju%C3%AD." target="_blank" rel="noopener" data-seta>
+            <svg class="ic via__ic" aria-hidden="true"><use href="#i-conversa"/></svg>
+            <h3 class="via__nome">Falar no WhatsApp</h3>
+            <p class="via__txt"><span class="via__dado">(55) 9 9110-3555</span>Direto com a recepção.</p>
+            <span class="seta via__seta" aria-hidden="true"><span class="seta__ic"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg>
+</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="via" href="tel:+555533333951" data-seta>
+            <svg class="ic via__ic" aria-hidden="true"><use href="#i-fone"/></svg>
+            <h3 class="via__nome">Ligar</h3>
+            <p class="via__txt"><span class="via__dado">(55) 3333-3951</span>No horário de atendimento.</p>
+            <span class="seta via__seta" aria-hidden="true"><span class="seta__ic"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg>
+</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="via" href="https://www.instagram.com/odontoijui/" target="_blank" rel="noopener" data-seta>
+            <svg class="ic via__ic" aria-hidden="true"><use href="#i-brilho"/></svg>
+            <h3 class="via__nome">Instagram</h3>
+            <p class="via__txt"><span class="via__dado">@odontoijui</span>Equipe, casos e dicas.</p>
+            <span class="seta via__seta" aria-hidden="true"><span class="seta__ic"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg>
+</span></span>
+          </a>
+        </li>
+      </ul>
+
+      <dl class="horario" data-revela="sobe" aria-label="Horário de atendimento">
+        <div data-dias="1 2 3 4 5"><dt>Segunda a sexta</dt><dd>8h30 às 12h · 13h30 às 19h</dd></div>
+        <div data-dias="6"><dt>Sábado</dt><dd>8h30 às 12h</dd></div>
+        <div data-dias="0"><dt>Domingo</dt><dd>Fechado</dd></div>
+      </dl>
+      <p class="horario__agora rotulo" data-agora aria-live="polite"></p>
+    </div>
+
+    <div class="contato__lado">
+      <div class="foto contato__foto" data-revela="foto">
+        <img src="/Program Files/Git/odontoijui-demo/img/contato-1600.webp" srcset="/Program%20Files/Git/odontoijui-demo/img/contato-800.webp 800w, /Program%20Files/Git/odontoijui-demo/img/contato-1600.webp 1600w" sizes="(max-width: 899px) 100vw, 56vw" width="960" height="720" alt="Recepção da OdontoIjuí" loading="lazy" decoding="async" data-desliza>
+      </div>
+
+      <div class="contato__local" data-revela="sobe" style="--i: 3">
+        <div class="contato__onde">
+          <p class="rotulo">Onde estamos</p>
+          <h3 class="contato__perto">No Centro, com estacionamento fácil.</h3>
+          <address class="contato__endereco">
+            <svg class="ic" aria-hidden="true"><use href="#i-pino"/></svg>
+            <span><strong>Rua Álvaro Chaves, 78, sala 02</strong> Centro · Ijuí/RS<small>CEP 98700-000</small></span>
+          </address>
+          <a class="botao botao--suave contato__mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20%C3%81lvaro%20Chaves%2C%2078%2C%20Centro%2C%20Iju%C3%AD%20RS" target="_blank" rel="noopener">
+            <svg class="ic" aria-hidden="true"><use href="#i-mapa"/></svg>
+            <span class="botao__txt">Ver no mapa</span>
+            <span class="botao__seta"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg>
+</span>
+          </a>
+        </div>
+        <div class="mapa" aria-hidden="true">
+          <svg class="mapa__ruas" viewBox="0 0 420 340" preserveAspectRatio="xMidYMid slice" focusable="false">
+            <g transform="rotate(-21 210 170)">
+              <g class="mapa__rua">
+                <path d="M-120 20H560M-120 124H560M-120 236H560M-120 338H560"/>
+                <path d="M30 -140V480M158 -140V480M282 -140V480M406 -140V480"/>
+              </g>
+              <g class="mapa__viela">
+                <path d="M-120 72H158M282 180H560M-120 290H158M94 124V236M344 -140V124M220 236V480"/>
+              </g>
+              <g class="mapa__nomes">
+                <text x="92" y="128">R. Álvaro Chaves</text>
+              </g>
+            </g>
+          </svg>
+          <span class="mapa__pino">
+            <span class="mapa__onda"></span>
+            <svg class="mapa__gota" viewBox="0 0 48 60" focusable="false"><path d="M24 58C24 58 4 38.500 4 23.500a20 20 0 0 1 40 0C44 38.500 24 58 24 58z"/></svg>
+            <span class="mapa__selo selo--ouro"><svg class="selo" viewBox="0 0 240 240" aria-hidden="true" focusable="false"><circle class="selo__aro" cx="120" cy="120" r="116" pathLength="1"/><circle class="selo__fio" cx="120" cy="120" r="105.5" pathLength="1"/><path class="selo__e" d="M120 80C108 65 79 61 71 83C64 103 73 121 81 141C87 157 89 183 99 185C109 187 109 157 120 151C131 157 131 187 141 185C151 183 153 157 159 141C167 121 176 103 169 83C161 61 132 65 120 80Z"/></svg>
+</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <!-- Rodapé: o nome gigante, e o "I" de IJUÍ é o vão onde o implante dourado (src/three, vem do Alvio) desce girando e
+     se rosqueia. Responsável técnica, CRO e CNPJ: [preencher] (obrigatórios pelo CFO antes de publicar). -->
+<footer class="rodape s-noite" id="rodape">
+  <p class="rodape__gigante" aria-label="OdontoIjuí">
+    <span aria-hidden="true">Odonto</span><span class="rodape__l" aria-hidden="true"><span class="rodape__vaga" data-vaga="rodape"></span></span><span aria-hidden="true">juí</span>
+  </p>
+  <div class="caixa">
+    <div class="rodape__colunas">
+      <nav aria-label="Seções do site, no rodapé">
+        <h2 class="rotulo">Clínica</h2>
+        <ul>
+          <li><a class="rodape__elo" href="#sobre">Sobre</a></li>
+          <li><a class="rodape__elo" href="#areas">Especialidades</a></li>
+          <li><a class="rodape__elo" href="#avaliacoes">Avaliações</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="rotulo">Contato</h2>
+        <ul>
+          <li><a class="rodape__elo" href="https://wa.me/5555991103555?text=Ol%C3%A1%21%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20OdontoIju%C3%AD." target="_blank" rel="noopener">WhatsApp (55) 9 9110-3555</a></li>
+          <li><a class="rodape__elo" href="tel:+555533333951">(55) 3333-3951</a></li>
+          <li><a class="rodape__elo" href="https://www.instagram.com/odontoijui/" target="_blank" rel="noopener">@odontoijui</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="rotulo">Endereço</h2>
+        <address>Rua Álvaro Chaves, 78, sala 02 <br>Centro · Ijuí/RS <br>Seg a sex 8h30–12h e 13h30–19h <br>Sáb 8h30–12h</address>
+      </div>
+      <div>
+        <h2 class="rotulo">Responsável técnica</h2>
+        <address>[preencher nome] <br>CRO-RS [preencher] <br>CNPJ [preencher]</address>
+      </div>
+    </div>
+
+    <div class="rodape__pe">
+      <p>© 2026 OdontoIjuí · Odontologia com empatia</p>
+      <a class="rodape__topo" href="#inicio">
+        <span>Voltar ao topo</span>
+        <span class="seta" aria-hidden="true"><span class="seta__ic"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg>
+</span></span>
+      </a>
+    </div>
+  </div>
+</footer>
+
+  <!-- Menu: a folha que abre pelo botão redondo do topo, com todas as seções e os contatos. -->
+<dialog class="folha" id="menu" aria-label="Menu do site">
+  <div class="folha__fundo" data-fecha></div>
+  <div class="folha__painel menu s-noite" data-lenis-prevent>
+    <div class="menu__topo">
+      <span class="rotulo">Menu</span>
+      <button class="seta menu__fecha" type="button" data-fecha aria-label="Fechar o menu"><svg class="ic" aria-hidden="true"><use href="#i-fechar"/></svg></button>
+    </div>
+    <nav class="menu__nav" aria-label="Todas as seções">
+      <a href="#inicio"><span>Início</span></a>
+      <a href="#sobre"><span>Sobre</span></a>
+      <a href="#areas"><span>Especialidades</span></a>
+      <a href="#dtm"><span>DTM e ronco</span></a>
+      <a href="#avaliacoes"><span>Avaliações</span></a>
+      <a href="#contato"><span>Contato</span></a>
+    </nav>
+    <div class="menu__pe">
+      <button class="botao botao--claro" type="button" data-agendar data-fecha>
+        <span class="botao__txt">Agendar avaliação</span>
+        <span class="botao__seta"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg>
+</span>
+      </button>
+      <ul>
+        <li><a class="rodape__elo" href="tel:+555533333951">(55) 3333-3951</a></li>
+        <li><a class="rodape__elo" href="https://wa.me/5555991103555?text=Ol%C3%A1%21%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20OdontoIju%C3%AD." target="_blank" rel="noopener">WhatsApp (55) 9 9110-3555</a></li>
+      </ul>
+    </div>
+  </div>
+</dialog>
+
+  <!-- Painel de leitura: abre com o detalhe de uma especialidade. Cada uma mora num <template data-painel="nome">;
+     o botão que abre diz o nome em data-painel (src/motion/folha.js copia o conteúdo para o painel). -->
+<dialog class="folha folha--leitura" id="painel" aria-label="Leitura">
+  <div class="folha__fundo" data-fecha></div>
+  <div class="folha__painel painel s-papel" data-lenis-prevent>
+    <button class="seta painel__fecha" type="button" data-fecha aria-label="Fechar"><svg class="ic" aria-hidden="true"><use href="#i-fechar"/></svg></button>
+    <div class="painel__corpo" data-painel-corpo></div>
+  </div>
+</dialog>
+
+<template data-painel="area-estetica">
+  <figure class="foto painel__foto"><img src="/Program Files/Git/odontoijui-demo/img/retrato-ruani-720.webp" width="960" height="640" alt="" decoding="async"></figure>
+  <div class="painel__texto">
+    <p class="rotulo">Especialidade</p>
+    <h2 class="painel__titulo">Estética e lentes</h2>
+    <p class="texto">Para quem quer mudar a cor, o formato ou o alinhamento visual dos dentes. A indicação certa (clareamento, faceta ou lente em cerâmica) depende da avaliação.</p>
+    <h3 class="rotulo painel__sub">O que inclui</h3>
+    <ul class="painel__lista">
+      <li>Clareamento dental</li>
+      <li>Facetas</li>
+      <li>Lentes em cerâmica</li>
+      <li>Restaurações estéticas</li>
+    </ul>
+    <div class="painel__quem">
+      <img src="/Program Files/Git/odontoijui-demo/img/retrato-ruani-320.webp" width="320" height="400" alt="" decoding="async">
+      <p><strong>Dra. Ruani Schuster</strong><span>Estética, Implantes e Ortodontia</span></p>
+    </div>
+    <div class="acoes">
+      <button class="botao" type="button" data-agendar data-esp="estetica" data-fecha>
+        <span class="botao__txt">Agendar avaliação</span>
+        <span class="botao__seta"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg>
+</span>
+      </button>
+    </div>
+  </div>
+</template>
+
+<template data-painel="area-orto">
+  <figure class="foto painel__foto"><img src="/Program Files/Git/odontoijui-demo/img/retrato-bianca-720.webp" width="960" height="640" alt="" decoding="async"></figure>
+  <div class="painel__texto">
+    <p class="rotulo">Especialidade</p>
+    <h2 class="painel__titulo">Ortodontia e alinhadores</h2>
+    <p class="texto">Para alinhar os dentes e acertar a mordida, em criança, adolescente ou adulto. Aparelho fixo ou alinhador invisível, conforme o caso.</p>
+    <h3 class="rotulo painel__sub">O que inclui</h3>
+    <ul class="painel__lista">
+      <li>Aparelho fixo</li>
+      <li>Alinhadores invisíveis</li>
+      <li>Manutenções periódicas</li>
+      <li>Contenção depois do tratamento</li>
+    </ul>
+    <div class="painel__quem">
+      <img src="/Program Files/Git/odontoijui-demo/img/retrato-bianca-320.webp" width="320" height="400" alt="" decoding="async">
+      <p><strong>Dra. Bianca Kahl Schuster</strong><span>Ortodontia, alinhadores e harmonização facial</span></p>
+    </div>
+    <div class="acoes">
+      <button class="botao" type="button" data-agendar data-esp="orto" data-fecha>
+        <span class="botao__txt">Agendar avaliação</span>
+        <span class="botao__seta"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg>
+</span>
+      </button>
+    </div>
+  </div>
+</template>
+
+<template data-painel="area-implantes">
+  <figure class="foto painel__foto"><img src="/Program Files/Git/odontoijui-demo/img/area-implantes-960.webp" width="960" height="640" alt="" decoding="async"></figure>
+  <div class="painel__texto">
+    <p class="rotulo">Especialidade</p>
+    <h2 class="painel__titulo">Implantes</h2>
+    <p class="texto">Para repor um ou mais dentes perdidos. O plano começa pela avaliação e pelos exames, e a equipe acompanha cada etapa até a coroa final.</p>
+    <h3 class="rotulo painel__sub">O que inclui</h3>
+    <ul class="painel__lista">
+      <li>Avaliação e exames</li>
+      <li>Planejamento do implante</li>
+      <li>Cirurgia e acompanhamento</li>
+      <li>Coroa sobre o implante</li>
+    </ul>
+    <div class="painel__quem">
+      <img src="/Program Files/Git/odontoijui-demo/img/retrato-ruani-320.webp" width="320" height="400" alt="" decoding="async">
+      <p><strong>Dra. Ruani Schuster</strong><span>Estética, Implantes e Ortodontia</span></p>
+    </div>
+    <div class="acoes">
+      <button class="botao" type="button" data-agendar data-esp="implantes" data-fecha>
+        <span class="botao__txt">Agendar avaliação</span>
+        <span class="botao__seta"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg>
+</span>
+      </button>
+    </div>
+  </div>
+</template>
+
+<template data-painel="area-canal">
+  <figure class="foto painel__foto"><img src="/Program Files/Git/odontoijui-demo/img/area-canal-960.webp" width="960" height="640" alt="" decoding="async"></figure>
+  <div class="painel__texto">
+    <p class="rotulo">Especialidade</p>
+    <h2 class="painel__titulo">Tratamento de canal</h2>
+    <p class="texto">Quando a polpa do dente inflama ou infecciona, o canal trata o dente por dentro para mantê-lo na boca. Na OdontoIjuí, quem faz é a endodontista.</p>
+    <h3 class="rotulo painel__sub">O que inclui</h3>
+    <ul class="painel__lista">
+      <li>Avaliação da dor e exames</li>
+      <li>Tratamento de canal</li>
+      <li>Retratamento quando preciso</li>
+      <li>Orientação depois do tratamento</li>
+    </ul>
+    <div class="painel__quem">
+      <img src="/Program Files/Git/odontoijui-demo/img/retrato-laura-320.webp" width="320" height="400" alt="" decoding="async">
+      <p><strong>Dra. Laura Dias Doebber</strong><span>Endodontista</span></p>
+    </div>
+    <div class="acoes">
+      <button class="botao" type="button" data-agendar data-esp="canal" data-fecha>
+        <span class="botao__txt">Agendar avaliação</span>
+        <span class="botao__seta"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg>
+</span>
+      </button>
+    </div>
+  </div>
+</template>
+
+<template data-painel="area-criancas">
+  <figure class="foto painel__foto"><img src="/Program Files/Git/odontoijui-demo/img/retrato-ellen-720.webp" width="960" height="640" alt="" decoding="async"></figure>
+  <div class="painel__texto">
+    <p class="rotulo">Especialidade</p>
+    <h2 class="painel__titulo">Odontopediatria</h2>
+    <p class="texto">Dentista de criança desde o primeiro dentinho. Consulta com calma, no tempo da criança, e orientação para os pais cuidarem em casa.</p>
+    <h3 class="rotulo painel__sub">O que inclui</h3>
+    <ul class="painel__lista">
+      <li>Primeira consulta do bebê</li>
+      <li>Prevenção e limpeza</li>
+      <li>Tratamento de cárie</li>
+      <li>Ortodontia preventiva e ortopedia funcional</li>
+    </ul>
+    <div class="painel__quem">
+      <img src="/Program Files/Git/odontoijui-demo/img/retrato-ellen-320.webp" width="320" height="400" alt="" decoding="async">
+      <p><strong>Dra. Ellen M. do Amaral</strong><span>Odontopediatria</span></p>
+    </div>
+    <div class="acoes">
+      <button class="botao" type="button" data-agendar data-esp="criancas" data-fecha>
+        <span class="botao__txt">Agendar avaliação</span>
+        <span class="botao__seta"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg>
+</span>
+      </button>
+    </div>
+  </div>
+</template>
+
+<template data-painel="area-geral">
+  <figure class="foto painel__foto"><img src="/Program Files/Git/odontoijui-demo/img/retrato-maria-720.webp" width="960" height="640" alt="" decoding="async"></figure>
+  <div class="painel__texto">
+    <p class="rotulo">Especialidade</p>
+    <h2 class="painel__titulo">Clínica geral</h2>
+    <p class="texto">O cuidado de rotina da família: revisão, limpeza e restauração, e o encaminhamento para a especialista quando o caso pedir.</p>
+    <h3 class="rotulo painel__sub">O que inclui</h3>
+    <ul class="painel__lista">
+      <li>Revisão e limpeza</li>
+      <li>Restaurações</li>
+      <li>Prevenção de cárie e gengivite</li>
+      <li>Encaminhamento dentro da equipe</li>
+    </ul>
+    <div class="painel__quem">
+      <img src="/Program Files/Git/odontoijui-demo/img/retrato-maria-320.webp" width="320" height="400" alt="" decoding="async">
+      <p><strong>Dra. Maria Eduarda</strong><span>Clínica geral</span></p>
+    </div>
+    <div class="acoes">
+      <button class="botao" type="button" data-agendar data-esp="geral" data-fecha>
+        <span class="botao__txt">Agendar avaliação</span>
+        <span class="botao__seta"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg>
+</span>
+      </button>
+    </div>
+  </div>
+</template>
+
+<template data-painel="area-dtm">
+  <figure class="foto painel__foto"><img src="/Program Files/Git/odontoijui-demo/img/destaque-1672.webp" width="960" height="640" alt="" decoding="async"></figure>
+  <div class="painel__texto">
+    <p class="rotulo">Especialidade</p>
+    <h2 class="painel__titulo">DTM, dor orofacial, ronco e apneia</h2>
+    <p class="texto">Dor na mandíbula, estalos, dor de cabeça ao acordar e ronco podem ter relação com a mordida e com a articulação. Só a avaliação diz o que é o seu caso.</p>
+    <h3 class="rotulo painel__sub">O que inclui</h3>
+    <ul class="painel__lista">
+      <li>Estalo, trava ou dor ao mastigar</li>
+      <li>Apertar ou ranger os dentes à noite</li>
+      <li>Dor de cabeça ou no rosto ao acordar</li>
+      <li>Ronco e pausas na respiração</li>
+    </ul>
+    <div class="painel__quem">
+      <img src="/Program Files/Git/odontoijui-demo/img/retrato-ruani-320.webp" width="320" height="400" alt="" decoding="async">
+      <p><strong>Dra. Ruani Schuster</strong><span>DTM, dor orofacial, ronco e apneia</span></p>
+    </div>
+    <div class="acoes">
+      <button class="botao" type="button" data-agendar data-esp="dtm" data-fecha>
+        <span class="botao__txt">Agendar avaliação</span>
+        <span class="botao__seta"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg>
+</span>
+      </button>
+    </div>
+  </div>
+</template>
+
+  <!-- Agendar (vem do Pente Fino, simplificado): gaveta em três passos (especialidade, dentista, turno) que termina
+     numa mensagem pronta no WhatsApp da clínica. Nada é cobrado nem gravado: quem confirma é a recepção. -->
+<div class="agenda s-papel" hidden>
+  <div class="agenda__veu" data-fechar></div>
+  <div class="agenda__gaveta" role="dialog" aria-modal="true" aria-labelledby="agenda-titulo" data-lenis-prevent>
+    <div class="agenda__cabeca">
+      <p class="rotulo" data-passo-rotulo>Passo 1 de 3</p>
+      <button class="seta agenda__fechar" type="button" data-fechar aria-label="Fechar"><svg class="ic" aria-hidden="true"><use href="#i-fechar"/></svg></button>
+      <h2 class="agenda__titulo" id="agenda-titulo" data-passo-titulo>Qual tratamento?</h2>
+      <div class="agenda__barra"><i></i></div>
+    </div>
+    <div class="agenda__corpo" data-corpo></div>
+    <div class="agenda__rodape">
+      <p class="agenda__resumo" data-resumo>Nada escolhido ainda</p>
+      <div class="agenda__botoes">
+        <button class="botao botao--suave botao--pequeno" type="button" data-voltar hidden><span class="botao__txt">Voltar</span></button>
+        <button class="botao botao--pequeno" type="button" data-seguir disabled><span class="botao__txt">Continuar</span><span class="botao__seta"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg>
+</span></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <canvas class="palco" aria-hidden="true"></canvas>
+
+</body>
+</html>
